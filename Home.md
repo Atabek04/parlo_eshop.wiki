@@ -1,1 +1,1 @@
-Welcome to the parlo_eshop wiki!
+Develop a comprehensive project management platform that enables users to create and manage projects, break them down into sub-tasks, assign tasks to team members, and receive notifications via Telegram. This platform will aim to streamline project workflows, enhance collaboration, and improve overall productivity.
